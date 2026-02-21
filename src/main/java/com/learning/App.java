@@ -33,7 +33,7 @@ public class App {
         System.out.println("Проект успешно запущен!");
 
         // Объявление переменной: тип int, имя result, значение — результат вызова add(2, 3)
-        int result = add(2, 3);
-        System.out.println("Пример: 2 + 3 = " + result);
+        int result = add(5, 3);
+        System.out.println("Сумма: " + result);
     }
 }
